@@ -1,0 +1,8 @@
+@echo off
+echo 正在启动图书管理系统...
+cd /d "%~dp0"
+start "后端服务" cmd /c "cd backend && call venv\Scripts\activate.bat && python app.py"
+start "前端服务" cmd /c "cd frontend && npm run dev"
+timeout /t 5 >nul
+start http://localhost:5173
+pause

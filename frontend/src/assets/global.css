@@ -1,0 +1,14 @@
+/* 全局背景 */
+body {
+  margin: 0;
+  padding: 0;
+  background: url('./OIP-C.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Helvetica Neue', Helvetica, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* 让主内容区域半透明白色，便于阅读 */
+#app {
+  min-height: 100vh;
+  background-color: rgba(255, 255, 255, 0.85);
+}
